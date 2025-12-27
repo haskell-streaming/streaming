@@ -1074,7 +1074,7 @@ foldM step begin done str = do
         loop rest x'
 {-# INLINABLE foldM #-}
 
--- the following requires GHC.Magic.oneShot:
+-- the following requires GHC.Exts.oneShot:
 -- foldM step begin done str = do
 --       x <- begin
 --       (x' :> r) <- streamFold
