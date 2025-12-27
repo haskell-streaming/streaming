@@ -42,7 +42,6 @@ import Prelude hiding (map, filter, drop, take, sum
                       , iterate, repeat, replicate, splitAt
                       , takeWhile, enumFrom, enumFromTo
                       , mapM, scanr, span, break, foldl)
-import GHC.Magic (oneShot)
 import GHC.Exts
 import qualified Data.Foldable as Foldable
 
